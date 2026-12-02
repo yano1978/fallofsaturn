@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { ReactComponent as Logo } from '../../static/images/logo.svg';
+import Logo from '../../static/images/logo.svg?react';
 import { gsap } from 'gsap';
 
 const LogoIcon = () => {

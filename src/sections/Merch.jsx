@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { ReactComponent as ArrowRight } from '../../static/icons/arrow-right.svg';
-import { ReactComponent as ArrowLeft } from '../../static/icons/arrow-left.svg';
+import ArrowRight from '../../static/icons/arrow-right.svg?react';
+import ArrowLeft from '../../static/icons/arrow-left.svg?react';
 
 const Merch = () => {
   let [showFront, toggleFront] = useState(false);
