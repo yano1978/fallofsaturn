@@ -4,14 +4,14 @@ Fall of Saturn Band's website
 
 ## Installation
 
-Use the package manager yarn to install dependencies
+Use npm to install dependencies
 
 ```bash
-yarn (install)
+npm install
 ```
 
 ## Run project locally
 
 ```bash
-yarn dev
+npm run dev
 ```

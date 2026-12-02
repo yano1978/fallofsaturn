@@ -6,13 +6,13 @@ This file provides guidance to Claude Code when working with code in this reposi
 
 ```bash
 # Start dev server
-yarn dev
+npm run dev
 
 # Production build
-yarn build
+npm run build
 
 # Preview production build locally
-yarn preview
+npm run preview
 ```
 
 ## Architecture
